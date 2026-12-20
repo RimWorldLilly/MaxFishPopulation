@@ -22,9 +22,8 @@
     <!-- <li>Mlie.CaptureThem</li> -->
     <li>brrainz.harmony</li>
   </loadAfter>
-  <description>낚시 인구수를 고정값으로 설정  
-모든 종류의 물고기가 낚임  
-낚시구역 설정시 계속  모드로 설정  
-</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.0</modVersion>
+  <description>물고기 개체수를 고정값으로 설정합니다.
+
+모든 종류의 물고기를 낚을 수 있게 하고, 낚시 구역을 설정하면 계속 낚시하는 모드로 둡니다.</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.5</modVersion>
 </ModMetaData>
