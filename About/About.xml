@@ -29,6 +29,16 @@ In Mod Settings, **Max Fish Population** controls the shared value (default: 1,0
 
 The **onPatch** checkbox toggles the Harmony patches; **Debug** controls diagnostic logging. The population value is global across biomes rather than configurable per biome. Custom fish not registered in the Fish category may not be included. Harmony is required.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE
+
 More details &amp; source code: https://github.com/RimWorldLilly/MaxFishPopulation#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.6</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.7</modVersion>
 </ModMetaData>
