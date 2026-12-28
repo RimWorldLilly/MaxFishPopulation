@@ -9,36 +9,38 @@
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li></loadAfter>
-  <description>물고기 개체수와 낚시 가능한 물고기 목록을 조정하는 RimWorld 1.6용 모드입니다. 모든 바이옴의 최대 물고기 개체 수를 지정한 값으로 바꾸고, 낚시 구역을 새로 만들 때 반복 모드를 '계속'으로 설정합니다.
+  <description>[한국어]
+물고기 최대 개체 수를 전역으로 조정하고, 물가에서 Fish 카테고리에 등록된 물고기를 바이옴 제한 없이 낚을 수 있도록 하는 RimWorld 1.6용 모드입니다. 새 낚시 구역은 반복 모드가 '계속'으로 설정됩니다.
 
-[주요 기능]
-• 최대 물고기 개체 수: 모드 옵션의 Max Fish Population 숫자 입력란에서 값을 지정합니다. 기본값은 1,000,000이며, 이 값은 모든 로드된 BiomeDef의 maxFishPopulation에 적용됩니다.
-• 모든 물고기 낚기: 물가의 물고기 목록을 설정할 때 바닐라 바이옴별 common/uncommon 분류 대신 게임의 Fish 카테고리에 등록된 물고기 ThingDef 전체를 일반·희귀 목록에 채웁니다. 따라서 바이옴별 물고기 목록에 제한되지 않고 등록된 물고기를 낚을 수 있도록 합니다.
-• 낚시 구역 반복: 새 Zone_Fishing이 만들어질 때 repeatMode를 DoForever로 설정해 낚시가 자동으로 계속되도록 합니다.
-• 패치 토글: 모드 옵션의 onPatch로 Harmony 패치를 켜거나 끌 수 있습니다. Debug는 진단 로그 설정입니다.
+[사용 방법]
+1. 옵션 > 모드 설정 > Lilly Max Fish Population을 엽니다.
+2. **Max Fish Population**에서 모든 로드된 바이옴에 적용할 최대 물고기 개체 수를 입력합니다. 기본값은 1,000,000입니다.
+3. **onPatch**를 켜면 모든 물고기 목록 및 새 낚시 구역 반복 설정에 관련된 패치가 적용됩니다. **Debug**는 진단 로그만 제어합니다.
+4. 설정은 전역으로 적용되며 바이옴별 개별 값은 지원하지 않습니다.
 
-[주의]
-• 최대 개체 수는 모든 BiomeDef에 적용되는 공통값입니다. 바이옴별로 서로 다른 값을 지정하는 기능은 제공하지 않습니다.
-• 모든 물고기 목록은 Fish 카테고리에 등록된 Def를 사용하므로, 해당 카테고리에 등록되지 않은 커스텀 물고기는 대상에서 제외될 수 있습니다.
-• Harmony가 필요합니다.
+[적용 범위 및 제한]
+모든 로드된 바이옴의 최대 개체 수를 같은 값으로 설정합니다. 낚시 대상은 게임의 Fish 카테고리에 등록된 ThingDef만 포함하므로, 카테고리에 등록되지 않은 커스텀 물고기는 제외될 수 있습니다. Harmony가 필요합니다.
 
-English
-A fishing adjustment mod that changes the maximum fish population across all loaded biomes, makes all fish registered in the game's Fish category available to water bodies, and sets newly created fishing zones to repeat forever.
+[English]
+A RimWorld 1.6 mod that configures the maximum fish population globally and makes fish registered in the game's Fish category available in water bodies regardless of biome. Newly created fishing zones use the **Do Forever** repeat mode.
 
-In Mod Settings, **Max Fish Population** controls the shared value (default: 1,000,000) written to each BiomeDef's maxFishPopulation. The water-body patch fills both common and uncommon fish lists from the Fish ThingDef category instead of using each biome's original fish list. New Zone_Fishing instances receive the DoForever repeat mode.
+[How to use]
+1. Open **Options > Mod Settings > Lilly Max Fish Population**.
+2. Enter the shared maximum in **Max Fish Population**. The default is 1,000,000.
+3. Enable **onPatch** to apply the Harmony changes for the fish lists and new fishing-zone repeat mode. **Debug** only controls diagnostic logging.
+4. The population value is shared by all loaded biomes; separate per-biome values are not supported.
 
-The **onPatch** checkbox toggles the Harmony patches; **Debug** controls diagnostic logging. The population value is global across biomes rather than configurable per biome. Custom fish not registered in the Fish category may not be included. Harmony is required.
+[Scope and requirements]
+The population setting is written to every loaded biome. Fishing candidates are taken from ThingDefs registered in the game's Fish category, so custom fish absent from that category may be excluded. Harmony is required.
 
 [저작권 및 라이선스]
 저작권자: Copyright (C) 2026 Lilly
 라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
 라이선스 전문: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE
 
-[Copyright &amp; License]
+[Copyright and License]
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
-Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE
-
-More details &amp; source code: https://github.com/RimWorldLilly/MaxFishPopulation#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.7</modVersion>
+Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.8</modVersion>
 </ModMetaData>
