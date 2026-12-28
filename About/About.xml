@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Lilly Max Fish Population</name>
   <packageId>Lilly.MaxFishPopulation</packageId>
@@ -42,5 +42,5 @@ The population setting is written to every loaded biome. Fishing candidates are 
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.8</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
 </ModMetaData>
