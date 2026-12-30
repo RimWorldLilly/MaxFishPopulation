@@ -13,9 +13,9 @@
 물고기 최대 개체 수를 전역으로 조정하고, 물가에서 Fish 카테고리에 등록된 물고기를 바이옴 제한 없이 낚을 수 있도록 하는 RimWorld 1.7용 모드입니다. 새 낚시 구역은 반복 모드가 '계속'으로 설정됩니다.
 
 [사용 방법]
-1. 옵션 > 모드 설정 > Lilly Max Fish Population을 엽니다.
+1. 옵션 > 모드 설정 > Max Fish Population을 엽니다.
 2. **Max Fish Population**에서 모든 로드된 바이옴에 적용할 최대 물고기 개체 수를 입력합니다. 기본값은 1,000,000입니다.
-3. **onPatch**를 켜면 물고기 목록 및 새 낚시 구역 반복 설정에 관련된 Harmony 패치가 적용됩니다.
+3. **on Patch**를 켜면 물고기 목록 및 새 낚시 구역 반복 설정에 관련된 Harmony 패치가 적용됩니다.
 4. 설정은 전역으로 적용되며 바이옴별 개별 값은 지원하지 않습니다.
 
 [적용 범위 및 제한]
@@ -25,9 +25,9 @@
 A RimWorld 1.7 mod that configures the maximum fish population globally and makes fish registered in the game's Fish category available in water bodies regardless of biome. Newly created fishing zones use the **Do Forever** repeat mode.
 
 [How to use]
-1. Open **Options > Mod Settings > Lilly Max Fish Population**.
+1. Open **Options > Mod Settings > Max Fish Population**.
 2. Enter the shared maximum in **Max Fish Population**. The default is 1,000,000.
-3. Enable **onPatch** to apply the Harmony patches for the fish lists and the repeat mode of newly created fishing zones.
+3. Enable **on Patch** to apply the Harmony patches for the fish lists and the repeat mode of newly created fishing zones.
 4. The population value is shared by all loaded biomes; separate per-biome values are not supported.
 
 [Scope and requirements]
@@ -50,5 +50,5 @@ English: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/README.e
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.12</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.13</modVersion>
 </ModMetaData>

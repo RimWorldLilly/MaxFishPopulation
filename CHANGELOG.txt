@@ -1,3 +1,6 @@
+v1.0.13
+- [문서] About 및 한국어·영어 README의 설정 창 이름을 실제 UI 표시값인 Max Fish Population으로 수정하고 체크박스 이름 표기를 일치
+
 v1.0.12
 - [문서] About의 게임 버전 설명을 RimWorld 1.7로 통일하고 Debug 옵션 안내를 실제 상태에 맞게 정정
 - [버전] 기본 브랜치 누적 커밋 수 12에 맞춰 modVersion 갱신

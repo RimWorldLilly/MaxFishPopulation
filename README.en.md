@@ -10,7 +10,7 @@ A RimWorld 1.7 mod that applies one maximum fish population value to every loade
 
 ## How to use
 
-1. Open **Options → Mod Settings → Lilly Max Fish Population**.
+1. Open **Options → Mod Settings → Max Fish Population**.
 2. Enter the shared maximum in **Max Fish Population**. The default is 1,000,000.
 3. Toggle **on Patch** to enable or disable the Harmony patches for fish lists and the repeat mode of newly created fishing zones.
 4. Save the settings and continue playing. The maximum population value is applied to all biomes loaded when the mod initializes.
