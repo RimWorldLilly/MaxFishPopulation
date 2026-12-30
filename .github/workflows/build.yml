@@ -49,7 +49,7 @@ jobs:
             throw "Build succeeded but Assemblies/MaxFishPopulation.dll was not created."
           }
 
-      - name: Commit built DLL to repository
+      - name: Commit built DLL and update release metadata
         shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
@@ -60,6 +60,33 @@ jobs:
             Write-Host "The built DLL has no changes; no commit is needed."
             exit 0
           }
+          if ($LASTEXITCODE -ne 1) {
+            throw "Could not inspect staged DLL changes."
+          }
+
+          $commitCount = [int](git rev-list --count HEAD) + 1
+          if ($LASTEXITCODE -ne 0) {
+            throw "Could not calculate the full commit count."
+          }
+
+          $aboutPath = "About/About.xml"
+          $aboutText = [System.IO.File]::ReadAllText($aboutPath)
+          $versionMatch = [regex]::Match($aboutText, '(<modVersion[^>]*>)(\d+)\.(\d+)\.\d+(</modVersion>)')
+          if (-not $versionMatch.Success) {
+            throw "Could not locate the semantic modVersion in About/About.xml."
+          }
+          $nextVersion = "$($versionMatch.Groups[2].Value).$($versionMatch.Groups[3].Value).$commitCount"
+          $aboutText = $aboutText.Substring(0, $versionMatch.Groups[0].Index) +
+            $versionMatch.Groups[1].Value + $nextVersion + $versionMatch.Groups[4].Value +
+            $aboutText.Substring($versionMatch.Groups[0].Index + $versionMatch.Groups[0].Length)
+          [System.IO.File]::WriteAllText($aboutPath, $aboutText, [System.Text.UTF8Encoding]::new($false))
+
+          $changelogPath = "CHANGELOG.txt"
+          $changelog = [System.IO.File]::ReadAllText($changelogPath)
+          $entry = "v$nextVersion`n- [빌드] .NET SDK 10 Release 빌드 산출물 갱신`n`n"
+          [System.IO.File]::WriteAllText($changelogPath, $entry + $changelog, [System.Text.UTF8Encoding]::new($false))
+
+          git add -- $aboutPath $changelogPath
           git commit -m "Build: update Assemblies/MaxFishPopulation.dll [skip ci]"
           if ($LASTEXITCODE -ne 0) {
             exit $LASTEXITCODE

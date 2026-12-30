@@ -1,3 +1,10 @@
+v1.0.12
+- [문서] About의 게임 버전 설명을 RimWorld 1.7로 통일하고 Debug 옵션 안내를 실제 상태에 맞게 정정
+- [버전] 기본 브랜치 누적 커밋 수 12에 맞춰 modVersion 갱신
+
+v1.0.11
+- [빌드] GitHub Actions에서 .NET SDK 10 Release 빌드에 성공하고 Assemblies/MaxFishPopulation.dll 갱신
+
 v1.0.10
 - [지원] RimWorld 1.7 전용 메타데이터로 갱신
 - [빌드] .NET SDK 10 및 RimWorld 1.7 참조 DLL 기반 SDK-style 프로젝트로 전환
