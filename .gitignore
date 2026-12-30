@@ -363,3 +363,6 @@ MigrationBackup/
 FodyWeavers.xsd
 /About/nppBackup
 /nppBackup
+
+# Local RimWorld reference DLL checkout used by GitHub Actions
+.build/

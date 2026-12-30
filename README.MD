@@ -1,26 +1,7 @@
-# 소개
-낚시 인구수를 고정값으로 설정  
-모든 종류의 물고기가 낚임  
-낚시구역 설정시 계속  모드로 설정  
+[AI 작업 가이드](AI_WORK_GUIDE.md) | [공통 개발 지침](https://github.com/RimWorldLilly/RimWorldModBase/blob/master/README.MD)
 
+[한국어](README.ko.md) | [English](README.en.md)
 
-# 다운로드 방법1
-우측상단 초록색 "<> Code" 클릭  
-Download ZIP 클릭
+# Lilly Max Fish Population
 
-# 다운로드 방법2
-깃허브 데스크톱 사용(구글링 하기)
-
-# 넣는곳
-RimWorld/mods
-
-# 구조 예시  
-<pre>
-RimWorld  
-ㄴMods  
-  ㄴ다운받은 모드 폴더(하위 폴더는 모드마다 다를수 있음)  
-    ㄴAbout  
-    ㄴAssemblies  
-    ㄴdef  
-    ㄴ기타 등등  
-<pre>
+RimWorld 1.7용 물고기 개체 수 및 낚시 대상 설정 모드입니다.

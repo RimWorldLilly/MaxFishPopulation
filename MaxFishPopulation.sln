@@ -1,9 +1,8 @@
-﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxFishPopulation", "Mod\MaxFishPopulation.csproj", "{FA1EAD0D-C24B-4E0C-BBAA-93AA64371656}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MaxFishPopulation", "Source\MaxFishPopulation.csproj", "{FA1EAD0D-C24B-4E0C-BBAA-93AA64371656}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

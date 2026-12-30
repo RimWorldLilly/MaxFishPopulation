@@ -4,7 +4,7 @@
   <packageId>Lilly.MaxFishPopulation</packageId>
   <author>Lilly</author>
   <url>https://github.com/RimWorldLilly/MaxFishPopulation</url>
-  <supportedVersions><li>1.6</li></supportedVersions>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl><downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl></li>
   </modDependencies>
@@ -33,14 +33,22 @@ A RimWorld 1.6 mod that configures the maximum fish population globally and make
 [Scope and requirements]
 The population setting is written to every loaded biome. Fishing candidates are taken from ThingDefs registered in the game's Fish category, so custom fish absent from that category may be excluded. Harmony is required.
 
+[설명서]
+한국어: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/README.ko.md
+English: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/README.en.md
+
 [저작권 및 라이선스]
 저작권자: Copyright (C) 2026 Lilly
 라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
 라이선스 전문: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE
 
+[Documentation]
+Korean: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/README.ko.md
+English: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/README.en.md
+
 [Copyright and License]
 Copyright holder: Copyright (C) 2026 Lilly
 License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/MaxFishPopulation/blob/master/LICENSE</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.10</modVersion>
 </ModMetaData>

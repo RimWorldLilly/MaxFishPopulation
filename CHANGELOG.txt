@@ -1,3 +1,10 @@
+v1.0.10
+- [지원] RimWorld 1.7 전용 메타데이터로 갱신
+- [빌드] .NET SDK 10 및 RimWorld 1.7 참조 DLL 기반 SDK-style 프로젝트로 전환
+- [빌드] 루트 Build.bat과 GitHub Actions Release 자동 빌드 추가
+- [구조] C# 소스를 Source/로 이동하고 솔루션 경로 갱신
+- [문서] 프로젝트별 AI 작업 가이드와 한국어·영어 README 추가
+
 v1.0.9
 - Update
 
